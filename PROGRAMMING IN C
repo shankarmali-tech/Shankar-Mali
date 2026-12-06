@@ -1,0 +1,17 @@
+#include <stdio.h>
+int main ()
+{
+int age=18
+char name=S
+float marks=93.3
+ 
+  printf("My age is 18\n" age)
+  printf("My name is S\n" name)
+  printf("My marks is 93.3\" marks)
+
+  scanf("%d",age)
+  scanf("%c",name)
+  scanf("%f",marks)
+ 
+  return 0
+}
