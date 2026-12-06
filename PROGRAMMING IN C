@@ -1,17 +1,11 @@
 #include <stdio.h>
 int main ()
 {
-int age=18
-char name=S
-float marks=93.3
- 
-  printf("My age is 18\n" age)
-  printf("My name is S\n" name)
-  printf("My marks is 93.3\" marks)
-
-  scanf("%d",age)
-  scanf("%c",name)
-  scanf("%f",marks)
- 
-  return 0
-}
+    int a,b,mul;
+    printf("Enter two integers:\n");
+    scanf("%d%d",&a,&b);
+    mul=a*b;
+    printf("multiplication=%d",mul);
+    
+    return 0;
+    }
