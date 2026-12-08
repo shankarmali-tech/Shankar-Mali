@@ -3,12 +3,9 @@
 
 int main()
 {
-    char a[20] = "HELLO";
-    char b[20];
+    char name[] = "ORION";
 
-    strcpy(b, a);
-
-    printf("%s", b);
+    printf("%d", strlen(name));
 
     return 0;
 }
