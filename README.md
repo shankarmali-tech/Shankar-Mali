@@ -2,9 +2,6 @@
 I am a STUDENT!<br>
 
 
-## 🌐 Socials:
-(https://instagram.com/Shankar_mali427) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Shankar Mali )
-
 # 💻 Tech Stack:
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white)
 # 📊 GitHub Stats:
