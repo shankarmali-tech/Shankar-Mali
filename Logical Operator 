@@ -1,0 +1,18 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 75, b = 65;
+
+    if(a > 50 && b > 50)
+    {
+        printf("PASS");
+    }
+    else
+    {
+        printf("FAIL");
+    }
+
+    return 0;
+}
