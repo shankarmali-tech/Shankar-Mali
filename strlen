@@ -7,5 +7,4 @@ int main()
 
     printf("%d", strlen(name));
 
-    return 0;
 }
